@@ -12,4 +12,3 @@ Polish	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_PL@565554/ma
 Spanish	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_ES@565555/master.m3u8
 Serbian	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_SR@565556/master.m3u8
 Arabic	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_AR@565557/master.m3u8
-Signs	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_SIGNS@432955/master.m3u8
