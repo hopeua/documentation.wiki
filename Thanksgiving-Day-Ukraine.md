@@ -1,4 +1,4 @@
-Live stream will start at **5:30pm GMT**.  
+Live stream will start at **3:00pm GMT**.  
 Additional information and watch live on https://tiny.cc/thanksgivingday
 
 ## Adaptive bitrate HLS streams
