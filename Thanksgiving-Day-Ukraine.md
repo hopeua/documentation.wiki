@@ -13,3 +13,6 @@ Spanish	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_ES@565555/m
 Serbian	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_SR@565556/master.m3u8
 Arabic	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_AR@565557/master.m3u8
 Signs   |       https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_SIGNS@567646/master.m3u8
+
+## YouTube
+To be done...
