@@ -15,4 +15,13 @@ Farsi	|	https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_FA@565557/mas
 Signs   |       https://bcliveunivsecure-lh.akamaihd.net/i/ThanksGivingDay_SIGNS@567646/master.m3u8
 
 ## YouTube
-To be done...
+Language | Embed code | URL
+---|---|---
+Ukrainian | `<iframe width="560" height="315" src="https://www.youtube.com/embed/vUn04UsHFIw?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/vUn04UsHFIw
+Russian | `<iframe width="560" height="315" src="https://www.youtube.com/embed/irtAA_ulYQY?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/irtAA_ulYQY
+English	| `<iframe width="560" height="315" src="https://www.youtube.com/embed/IKkAGOqaEas?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/IKkAGOqaEas
+Polish	| `<iframe width="560" height="315" src="https://www.youtube.com/embed/p_olCTtqbNo?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/p_olCTtqbNo
+Spanish	| `<iframe width="560" height="315" src="https://www.youtube.com/embed/Qz2TGhoJowI?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/Qz2TGhoJowI
+Romanian| `<iframe width="560" height="315" src="https://www.youtube.com/embed/zpXYfPwIXjM?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/zpXYfPwIXjM
+Farsi	| `<iframe width="560" height="315" src="https://www.youtube.com/embed/5dqNWD7q8RA?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/5dqNWD7q8RA
+Signs   | `<iframe width="560" height="315" src="https://www.youtube.com/embed/pRi71hEfC2c?rel=0" frameborder="0" allowfullscreen></iframe>` | https://youtu.be/pRi71hEfC2c
